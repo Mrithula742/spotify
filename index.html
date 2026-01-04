@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spot-Clone</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="navbar">
+    <div class="left-nav">
+      <i class="fa-brands fa-spotify"></i>
+    </div>
+    <div class="center-nav">
+      <button class="home-btn">
+        <i class="fa-solid fa-house"></i>
+      </button>
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="What do you want to play?" style="font-size:20px">
+        <div class="shortcut-hint">
+          <span>Ctrl</span>
+          <span>K</span>
+        </div>
+      </div>
+    </div>
+    <div class="right-nav">
+      <span class="nav-link">Explore Premium</span>
+      <span class="nav-link">Download</span>
+      <span class="divider"></span>
+      <span class="nav-link">Install App <i class="fa-solid fa-download"></i></span>
+      <button class="auth-btn signin-btn">Sign In</button>
+      <button class="auth-btn login-btn">Log In</button>
+    </div>
+  </div>
+  <div id="sidebar" class="sidebar">
+    <div class="library-header">
+      <h3>Your Library</h3>
+      <i class="fa-solid fa-plus"></i>
+    </div>
+    <div class="create-box">
+      <h4>Create your first playlist</h4>
+      <p>It's easy, we'll help you</p>
+      <button class="white-btn">Create playlist</button>
+    </div>
+    <div class="create-box">
+      <h4>Let's find some podcasts to follow</h4>
+      <p>We'll keep you updated on new episodes</p>
+      <button class="white-btn">Browse podcasts</button>
+    </div>
+    <div class="sidebar-footer">
+      <span>Legal</span>
+      <span>Safety & Privacy Center</span>
+      <span>Privacy Policy</span>
+      <span>Cookies</span>
+      <span>About Ads</span>
+      <span>Accessibility</span>
+    </div>
+    <button class="language-btn">
+      <i class="fa-solid fa-globe"></i> English
+    </button>
+  </div>
+  <button id="sidebarToggle" class="toggle-btn">
+      <i class="fa-solid fa-bars"></i>
+  </button>
+  <div class="main">
+    <section class="section">
+      <div class="section-header">
+        <h2>Trending songs</h2>
+        <span class="show-all">Show all</span>
+      </div>
+      <div class="card-row">
+        <div class="song-card">
+          <img src="images/pick up the phone.png">
+          <i class="fa-solid fa-play play-icon"></i>
+          <p class="title">Pick Up the Phone</p>
+          <p class="subtitle">Travis Scott</p>
+        </div>
+        <div class="song-card">
+          <img src="images/love.png">
+          <i class="fa-solid fa-play play-icon"></i>
+          <p class="title">Savage Love</p>
+          <p class="subtitle">Jason Derulo</p>
+        </div>
+        <div class="song-card">
+          <img src="images\aaro.png">
+          <i class="fa-solid fa-play play-icon"></i>
+          <p class="title">Eppadi Vandhaayo</p>
+          <p class="subtitle">Siddhu Kumaran</p>
+        </div>
+        <div class="song-card">
+          <img src="images\joe.png">
+          <i class="fa-solid fa-play play-icon"></i>
+          <p class="title">Urugi Urugi</p>
+          <p class="subtitle">Vignesh RamaKrishna</p>
+        </div>
+        <div class="song-card">
+          <img src="images\yourself.png">
+          <i class="fa-solid fa-play play-icon"></i>
+          <p class="title">Love yourself</p>
+          <p class="subtitle">Justin Bieber</p>
+        </div>
+        <div class="song-card">
+          <img src="images\hindi.png">
+          <i class="fa-solid fa-play play-icon"></i>
+          <p class="title">Nadaaniyen</p>
+          <p class="subtitle">Akshath Acharya</p>
+        </div>
+        <div class="song-card">
+          <img src="images\sr.png">
+          <i class="fa-solid fa-play play-icon"></i>
+          <p class="title">Kurumugil</p>
+          <p class="subtitle">Sai Vignesh</p>
+        </div>
+        <div class="song-card">
+          <img src="images\tajue.png">
+          <i class="fa-solid fa-play play-icon"></i>
+          <p class="title">Kanu Tujhe</p>
+          <p class="subtitle">Kushagra</p>
+        </div>
+        <div class="song-card">
+          <img src="images\star.png">
+          <i class="fa-solid fa-play play-icon"></i>
+          <p class="title"> In The Star</p>
+          <p class="subtitle">Kushagra</p>
+        </div>
+        <div class="song-card">
+          <img src="images\telugu.png">
+          <i class="fa-solid fa-play play-icon"></i>
+          <p class="title">Anuvanuvuu</p>
+          <p class="subtitle">Arijit Singh</p>
+        </div>
+        <div class="song-card">
+          <img src="images\nira.png">
+          <i class="fa-solid fa-play play-icon"></i>
+          <p class="title">Nira</p>
+          <p class="subtitle">Sid sriram</p>
+        </div>
+        <div class="song-card">
+          <img src="images\sr.png">
+          <i class="fa-solid fa-play play-icon"></i>
+          <p class="title">Hey Sita Hey Rama</p>
+          <p class="subtitle">S.P Charan,Sindhuri</p>
+        </div>
+         <div class="song-card">
+          <img src="images\gost.png">
+          <i class="fa-solid fa-play play-icon"></i>
+          <p class="title">Finding Her</p>
+          <p class="subtitle">Justin Bieber</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <h2>Popular artists</h2>
+        <span class="show-all">Show all</span>
+      </div>
+      <div class="card-row">
+        <div class="artist-card">
+          <img src="images\anirudhu.png">
+          <i class="fa-solid fa-play radio-play"></i>
+          <p class="title">Anirudh Ravichander</p>
+          <p class="subtitle">Artist</p>
+        </div>
+        <div class="artist-card">
+          <img src="images\AR.png">
+          <i class="fa-solid fa-play radio-play"></i>
+          <p class="title">A.R. Rahman</p>
+          <p class="subtitle">Artist</p>
+        </div>
+        <div class="artist-card">
+          <img src="images\justin.png">
+          <i class="fa-solid fa-play radio-play"></i>
+          <p class="title">Justin Bieber</p>
+          <p class="subtitle">Artist</p>
+        </div>
+        <div class="artist-card">
+          <img src="images\jackson.png">
+          <i class="fa-solid fa-play radio-play"></i>
+          <p class="title">Michael Jackson</p>
+          <p class="subtitle">Artist</p>
+        </div>
+        <div class="artist-card">
+          <img src="images\taylor.png">
+          <i class="fa-solid fa-play radio-play"></i>
+          <p class="title">Taylor Swift</p>
+          <p class="subtitle">Artist</p>
+        </div>
+        <div class="artist-card">
+          <img src="images\pritam.png">
+          <i class="fa-solid fa-play radio-play"></i>
+          <p class="title">Pritam</p>
+          <p class="subtitle">Artist</p>
+        </div>
+        <div class="artist-card">
+          <img src="images\sign.png">
+          <i class="fa-solid fa-play radio-play"></i>
+          <p class="title">Arijit Singh</p>
+          <p class="subtitle">Artist</p>
+        </div>
+        <div class="artist-card">
+          <img src="images\artif.png">
+          <i class="fa-solid fa-play radio-play"></i>
+          <p class="title">Atif Aslam</p>
+          <p class="subtitle">Artist</p>
+        </div>
+        <div class="artist-card">
+          <img src="images\weekend.png">
+          <i class="fa-solid fa-play radio-play"></i>
+          <p class="title">Weekend</p>
+          <p class="subtitle">Artist</p>
+        </div>
+        <div class="artist-card">
+          <img src="images\yoyo.png">
+          <i class="fa-solid fa-play radio-play"></i>
+          <p class="title">Yo Yo Honey Singh</p>
+          <p class="subtitle">Artist</p>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-header">
+        <h2>Popular radio</h2>
+        <span class="show-all">Show all</span>
+      </div>
+      <div class="card-row radio-grid">
+      <div class="radio-card yellow">
+        <img src="images\r.png">
+        <i class="fa-solid fa-play radio-play"></i>
+        <p class="radio-title">Fleetwood Mac</p>
+        <p class="subtitle">With Pritam, Sachet Tandon and more</p>
+      </div>
+      <div class="radio-card mint">
+        <img src="images\o.png">
+        <i class="fa-solid fa-play radio-play"></i>
+        <p class="radio-title">Noah Kahan</p>
+        <p class="subtitle">With Pritam,Shankar-Ehsaan-Loy and more</p>
+      </div>
+      <div class="radio-card peach">
+        <img src="images\i.png">
+        <i class="fa-solid fa-play radio-play"></i>
+        <p class="radio-title">Bennie Man</p>
+        <p class="subtitle">With I-Octane,FYA SAGA and more</p>
+      </div>
+      <div class="radio-card pink">
+        <img src="images\a.png">
+        <i class="fa-solid fa-play radio-play"></i>
+        <p class="radio-title">Drake</p>
+        <p class="subtitle">With Bryson Tiller,DJ Khaled and more</p>
+      </div>
+      <div class="radio-card grey">
+        <img src="images\rad.png">
+        <i class="fa-solid fa-play radio-play"></i>
+        <p class="radio-title">Mehka</p>
+        <p class="subtitle">With ETSU,Triple OG and more</p>
+      </div>
+      <div class="radio-card mint">
+        <img src="images\o.png">
+        <i class="fa-solid fa-play radio-play"></i>
+        <p class="radio-title">Noah Kahan</p>
+        <p class="subtitle">With Pritam,Shankar-Ehsaan-Loy and more</p>
+      </div>
+     </div>
+    </section>
+    <section class="section"> 
+       <div class="section-header">
+       <h2>Albums featuring songs you like</h2>
+       <span class="show-all">Show all</span>
+       </div>
+       <div class="albums-grid">
+        <div class="album">
+          <img src="images\dhurandhar.png">
+          <i class="fa-solid fa-play radio-play"></i>
+          <p class="album-title">Isha Jalakar</p>
+          <p class="artist">Shashwat Sachdev,Shahzad</p>
+        </div>
+        <div class="album">
+          <img src="images\bunny.png">
+          <i class="fa-solid fa-play radio-play"></i>
+          <p class="album-title">Tum Ho Toh</p>
+          <p class="artist">Saiyaara,Vishal Mishra</p>
+        </div>
+        <div class="album">
+          <img src="images\tomorrow.png">
+          <i class="fa-solid fa-play radio-play"></i>
+          <p class="album-title">Hurry Up Tomorrow</p>
+          <p class="artist">Weekend,Nu'ron </p>
+        </div>
+        <div class="album">
+          <img src="images\spot.png">
+          <i class="fa-solid fa-play radio-play"></i>
+          <i class="fa-solid fa-play radio-play"></i>
+          <p class="album-title">You will be alright girl</p>
+          <p class="artist">Alex Warren</p>
+        </div>
+        <div class="album">
+          <img src="images\in.png">
+          <i class="fa-solid fa-play radio-play"></i>
+          <p class="album-title">Arz Kiya Hai</p>
+          <p class="artist">Anuv Jain</p>
+        </div>
+        <div class="album">
+          <img src="images\tify.png">
+          <i class="fa-solid fa-play radio-play"></i>
+          <p class="album-title">Chanel</p>
+          <p class="artist">Tyla</p>
+        </div>
+        <div class="album">
+         <img src="images\taylor.png">
+         <i class="fa-solid fa-play radio-play"></i>
+         <p class="album-title">Secrete Of Us</p>
+         <p class="artist">Taylor Shift</p>
+        </div>
+        <div class="album">
+         <img src="images\album.png">
+         <i class="fa-solid fa-play radio-play"></i>
+         <p class="album-title">Nine Track Mind</p>
+         <p class="artist">Charlie Puth</p>
+        </div>
+        <div class="album">
+        <img src="images\otify.png">
+        <i class="fa-solid fa-play radio-play"></i>
+        <p class="album-title">Safe Heaven</p>
+        <p class="artist">Ruth B</p>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+  <div class="section-header">
+    <h2>Featured Charts</h2>
+    <span class="show-all">Show all</span>
+  </div>
+  <div class="card-row">
+    <div class="chart-card purple  chart-featured">
+      <div class="chart-content">
+        <i class="fa-brands fa-spotify spotify-icon"></i>
+        <h3>Top<br>Songs<br>Global</h3>
+      </div>
+      <div class="chart-bottom">
+        <i class="fa-solid fa-arrow-up-right-from-square chart-arrow"></i>
+        <span>Weekly Music Charts</span>
+      </div>
+      <i class="fa-solid fa-play radio-play"></i>
+    </div>
+    <div class="chart-card red  chart-featured">
+      <div class="chart-content">
+        <i class="fa-brands fa-spotify spotify-icon"></i>
+        <h3>Top<br> Songs<br>India</h3>
+      </div>
+      <div class="chart-bottom">
+        <i class="fa-solid fa-arrow-up-right-from-square chart-arrow"></i>
+        <span>Weekly Music Charts</span>
+      </div>
+      <i class="fa-solid fa-play radio-play"></i>
+    </div>
+    <div class="chart-card blue">
+      <div class="chart-content">
+        <i class="fa-brands fa-spotify spotify-icon"></i>
+        <h3>Top 50</h3>
+        <span class="chart-line"></span>
+        <p>GLOBAL</p>
+      </div>
+      <i class="fa-solid fa-play radio-play"></i>
+    </div>
+    <div class="chart-card green ">
+      <div class="chart-content">
+        <i class="fa-brands fa-spotify spotify-icon"></i>
+        <h3>Viral 50</h3>
+        <span class="chart-line"></span>
+        <p>INDIA</p>
+      </div>
+      <i class="fa-solid fa-play radio-play"></i>
+    </div>
+    <div class="chart-card teal ">
+      <div class="chart-content">
+        <i class="fa-brands fa-spotify spotify-icon"></i>
+        <h3>Top 50</h3>
+        <span class="chart-line"></span>
+        <p>GLOBAL</p>
+      </div>
+      <i class="fa-solid fa-play radio-play"></i>
+    </div>
+    <div class="chart-card violet">
+      <div class="chart-content">
+        <i class="fa-brands fa-spotify spotify-icon"></i>
+        <h3>Viral 50</h3>
+        <span class="chart-line"></span>
+        <p>INDIA</p>
+      </div>
+      <i class="fa-solid fa-play radio-play"></i>
+    </div>
+  </div>
+   </section>
+   <footer class="spotify-footer">
+  <div class="footer-divider"></div>
+  <div class="footer-top">
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a>About</a>
+        <a>Jobs</a>
+        <a>For the Record</a>
+      </div>
+      <div class="footer-col">
+        <h4>Communities</h4>
+        <a>For Artists</a>
+        <a>Developers</a>
+        <a>Advertising</a>
+        <a>Investors</a>
+        <a>Vendors</a>
+      </div>
+      <div class="footer-col">
+        <h4>Useful links</h4>
+        <a>Support</a>
+        <a>Free Mobile App</a>
+        <a>Popular by Country</a>
+        <a>Import Your music</a>
+      </div>
+      <div class="footer-col">
+        <h4>Spotify Plans</h4>
+        <a>Permium Standard</a>
+        <a>Premium Platinum</a>
+        <a>Premium Student</a>
+        <a>Spotify Free</a>
+      </div>
+    </div>
+    <div class="footer-socials">
+      <i class="fa-brands fa-instagram"></i>
+      <i class="fa-brands fa-twitter"></i>
+      <i class="fa-brands fa-facebook"></i>
+    </div>
+  </div>
+  <div class="footer-divider"></div>
+  <div class="footer-bottom">
+    <span>© 2025 Spotify AB</span>
+  </div>
+</footer>
+ </div>
+ <div class="spotify-preview">
+  <div class="preview-left">
+    <strong>Preview of Spotify</strong>
+    <span>
+      Sign up to get unlimited songs and podcasts with occasional ads.
+      No credit card needed.
+    </span>
+  </div>
+  <button class="preview-btn">Sign up free</button>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
